@@ -1,0 +1,25 @@
+app:
+  name: houdini-gemma-rag
+  locale_default: ja
+
+llm:
+  provider: llama_cpp
+  model_name: gemma-4-4b
+  quantization: Q4_K_M
+
+embedding:
+  model_name: intfloat/multilingual-e5-large-instruct
+
+reranker:
+  model_name: BAAI/bge-reranker-v2-m3
+
+vector_db:
+  provider: qdrant
+  collection: houdini_docs
+
+paths:
+  raw_html_dir: data/raw_html
+  cleaned_dir: data/cleaned
+  chunks_dir: data/chunks
+  index_dir: data/index
+

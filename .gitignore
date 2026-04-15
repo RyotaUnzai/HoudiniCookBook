@@ -1,0 +1,78 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+build/
+.env
+.env.*
+
+data/raw_html/*
+data/cleaned/*
+data/chunks/*
+data/index/*
+data/eval_runs/*
+
+!data/raw_html/.gitkeep
+!data/cleaned/.gitkeep
+!data/chunks/.gitkeep
+!data/index/.gitkeep
+!data/eval_runs/.gitkeep
+
+# Python packaging / build
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Python tooling / coverage
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.hypothesis/
+
+# Logs
+*.log
+logs/
+
+# IDE / editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Local python version pin
+.python-version
+
+# Frontend caches / outputs
+.npm/
+.pnpm-store/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+coverage/
+
+# Local models / caches
+models/
+checkpoints/
+hf_cache/
+huggingface/
+.cache/huggingface/
+.cache/torch/
+
+# Local-only config
+config/settings.yaml
+config/settings.local.yaml
+
+# Temp work
+tmp/
+temp/
+scratch/
